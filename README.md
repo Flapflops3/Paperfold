@@ -4,7 +4,9 @@
 
 Paperfold is a Codex agent and skill that turns product materials into an illustrated manual. Each topic pairs a large diagram with three steps. Turn the pages, unfold a strip of eight panels or fold a single pair back together
 
-![English-first guide with a diagram on the left and three steps on the right](docs/spread.jpg)
+[![Fold and turn an eight-panel manual](docs/demo.gif)](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4)
+
+[Your Project Needs a Manual · English video, 49 seconds](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4)
 
 ## Try the reader
 
