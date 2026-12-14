@@ -1,12 +1,12 @@
-# Paperfold
+![Paperfold · A walking accordion manual](.github/cover.png)
 
-[简体中文](README.zh-CN.md) · [Download Paperfold 1.0](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-1.0.0.zip) · [Interactive sample](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html) · [PDF sample](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
+**Paperfold** is a Codex agent and skill for making illustrated manuals. Give it product screenshots and release notes. Each topic gets a two-page spread with a large illustration on one side and three steps on the other
 
-Paperfold is a Codex agent and skill that turns product materials into an illustrated manual. Each topic pairs a large diagram with three steps. Turn the pages, unfold a strip of eight panels or fold a single pair back together
+**[Download Paperfold](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-1.0.0.zip)**　·　[Try the HTML manual](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html)　·　[Read the PDF](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)　·　[Watch the demo](https://youtu.be/z8GkIXnMs3I)
 
-[![Fold and turn an eight-panel manual](docs/demo.gif)](https://youtu.be/z8GkIXnMs3I)
+[![A guide opens into a strip of eight panels](docs/demo.gif)](https://youtu.be/z8GkIXnMs3I)
 
-[Watch on YouTube](https://youtu.be/z8GkIXnMs3I) · [Download the film](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [See the guide in Self Coverflow](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
+[Download the film](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [See a finished manual for Self Coverflow](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
 
 ## Try the reader
 
@@ -22,7 +22,7 @@ Download the HTML sample and open it in a desktop browser. Text and images trave
 | Turn the sheet over | Drag sideways on the open strip |
 | Return to the cover | Press Home |
 
-![Reverse of the accordion guide](docs/back.jpg)
+[See the reverse of the accordion guide](docs/back.jpg)
 
 ## Make a manual
 
@@ -32,7 +32,7 @@ Use Node.js 22.13 or newer. Chrome or Chromium is required for layout checks and
 2. For project-only use, open that folder in Codex as a trusted project. For a personal installation across projects, run `node install.mjs` in the extracted folder. It stops if either destination already exists
 3. Start a new session and invoke `$paperfold`, or explicitly ask Codex to delegate the guide to the paperfold agent
 
-> Use $paperfold to turn the attached screenshots and release notes into a quick-start guide. Put English first and Simplified Chinese second. Include an offline HTML manual, a printable PDF and editable sources
+> Use $paperfold to turn the attached screenshots and release notes into a quick-start guide. Include an offline HTML manual, a printable PDF and editable sources
 
 The [agent definition](.codex/agents/paperfold.toml) describes the assignment. The [skill](.agents/skills/paperfold/SKILL.md) contains the writing instructions, renderer and checks. The personal installer adds these two entries to your home folder. To uninstall, back up any edits and remove those entries
 
