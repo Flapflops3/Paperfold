@@ -1,8 +1,10 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong></p>
+
 ![Paperfold · A walking accordion manual](.github/cover.png)
 
 **Paperfold** is a Codex agent and skill for making illustrated manuals. Give it product screenshots and release notes. Each topic gets a two-page spread with a large illustration on one side and three steps on the other
 
-[简体中文](README.zh-CN.md)　·　**[Download Paperfold Skill](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip)**　·　[Try the HTML manual](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[Read the PDF](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)　·　[Watch the demo](https://youtu.be/z8GkIXnMs3I)
+**[Download Paperfold Skill](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip)**　·　[Try the HTML manual](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[Read the PDF](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)　·　[Watch the demo](https://youtu.be/z8GkIXnMs3I)
 
 The folded reader shows the mirrored print on the reverse of each panel. Show-through is lighter on the cover (3.1%) than inside (4.3%). It moves with the sheet and disappears in print and PDF output
 
