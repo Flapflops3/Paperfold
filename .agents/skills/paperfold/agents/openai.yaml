@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paperfold"
+  short_description: "Create and check illustrated folding manuals"
+  default_prompt: "Use $paperfold to turn these product materials into an English-first bilingual manual with offline HTML, a PDF and editable sources."

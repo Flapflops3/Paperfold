@@ -1,0 +1,323 @@
+{
+  "slug": "Paperfold",
+  "name": "Paperfold",
+  "edition": "Reader guide   /   01",
+  "cover": "page0.svg",
+  "coverAlt": "Eight panels joined by alternating folds",
+  "about": [
+    "Paperfold   /   Reader guide",
+    "折页说明书   /   01"
+  ],
+  "signature": "signature.png",
+  "chapters": [
+    {
+      "title": [
+        "Contents",
+        "目录"
+      ],
+      "guide": "Choose a topic",
+      "art": "page1.svg",
+      "alt": "Select a topic to open the matching spread",
+      "caption": [
+        "Select a topic to open the matching spread",
+        "点击章节名称，直接打开一组对页"
+      ],
+      "steps": [
+        [
+          "Open the file",
+          "Open the HTML file in a browser",
+          "用浏览器打开收到的 HTML 文件"
+        ],
+        [
+          "Find a topic",
+          "Find seven topics and notes on the cover",
+          "封面目录按顺序列出七个栏目和附记"
+        ],
+        [
+          "Select a heading",
+          "Select a topic to open the corresponding pages",
+          "选中你想读的主题，直接进入这一栏"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "目次から章を選びます"
+        ],
+        [
+          "FR",
+          "Choisir un chapitre"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Page turns",
+        "翻页"
+      ],
+      "guide": "Turn the page",
+      "art": "page2.svg",
+      "alt": "Drag left to advance or right to go back",
+      "caption": [
+        "Drag left to advance or right to go back",
+        "向左拖动前进，向右拖动返回"
+      ],
+      "steps": [
+        [
+          "Start on a page",
+          "Start on the illustration or body text",
+          "从大图或正文处开始，不要按在页眉上"
+        ],
+        [
+          "Drag sideways",
+          "Drag left for the next topic and right for the previous one",
+          "向左看下一栏，向右看上一栏"
+        ],
+        [
+          "Release",
+          "Complete the drag or use the left and right arrow keys",
+          "拖过一段距离再松手，或使用左右方向键"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "左右にドラッグしてめくります"
+        ],
+        [
+          "FR",
+          "Feuilleter de gauche à droite"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Unfold",
+        "铺开"
+      ],
+      "guide": "Open the sheet",
+      "art": "page3.svg",
+      "alt": "Double-click the page footer to unfold the sheet",
+      "caption": [
+        "Double-click the page footer to unfold the sheet",
+        "双击页底的「双击铺开」"
+      ],
+      "steps": [
+        [
+          "Find the footer",
+          "Locate the control between the page number and dots",
+          "看页码与圆点之间的展开标记"
+        ],
+        [
+          "Double-click",
+          "Double-click in the same spot to open the folds",
+          "在同一位置连点两次，观察折页依次展开"
+        ],
+        [
+          "Open a topic",
+          "Click a panel to return to its spread",
+          "单击展开的某一页，回到对应栏目"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "下部をダブルクリックします"
+        ],
+        [
+          "FR",
+          "Double-cliquer en bas de page"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Zoom",
+        "缩放"
+      ],
+      "guide": "Look closer",
+      "art": "page4.svg",
+      "alt": "Place the pointer where you want to zoom",
+      "caption": [
+        "Place the pointer where you want to zoom",
+        "铺开后，将鼠标移到想看的位置"
+      ],
+      "steps": [
+        [
+          "Unfold the guide",
+          "Unfold the guide first",
+          "双击页底，让一整排纸页展开"
+        ],
+        [
+          "Scroll",
+          "Point at a panel and scroll to zoom",
+          "指向目标页，用滚轮调整大小"
+        ],
+        [
+          "Reset the view",
+          "Press 0 to fit the entire strip in view",
+          "在铺开状态按数字键 0，让纸张重新适应窗口"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "ホイールで拡大します"
+        ],
+        [
+          "FR",
+          "Zoomer avec la molette"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Pan",
+        "平移"
+      ],
+      "guide": "Move the sheet",
+      "art": "page5.svg",
+      "alt": "Hold the middle button to move the sheet",
+      "caption": [
+        "Hold the middle button to move the sheet",
+        "按住鼠标中键移动放大后的纸页"
+      ],
+      "steps": [
+        [
+          "Zoom in",
+          "Zoom into an unfolded panel",
+          "在铺开的纸面上先用滚轮放大"
+        ],
+        [
+          "Hold the wheel",
+          "Hold down the wheel and drag sideways",
+          "按住中键，再沿水平方向拖动鼠标"
+        ],
+        [
+          "Select a page",
+          "Release the button and select a panel",
+          "松开中键，然后单击想读的栏目"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "中ボタンを押して移動します"
+        ],
+        [
+          "FR",
+          "Maintenir le bouton du milieu"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Fold",
+        "折叠"
+      ],
+      "guide": "Fold a pair",
+      "art": "page6.svg",
+      "alt": "Select a crease between neighbouring panels",
+      "caption": [
+        "Select a crease between neighbouring panels",
+        "单击两页之间的折痕"
+      ],
+      "steps": [
+        [
+          "Find a crease",
+          "Locate a crease on the open strip",
+          "在铺开状态找到两张相邻纸页的连接处"
+        ],
+        [
+          "Fold two panels",
+          "Click the seam to fold the adjacent panels",
+          "点一下中缝，观察这两页合在一起"
+        ],
+        [
+          "Unfold again",
+          "Double-click the footer to restore the folds",
+          "双击页脚，展开刚才合起的折页"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "折り目をクリックします"
+        ],
+        [
+          "FR",
+          "Cliquer sur le pli"
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Reverse",
+        "翻面"
+      ],
+      "guide": "Read both sides",
+      "art": "page7.svg",
+      "alt": "Swipe across the strip to turn it over",
+      "caption": [
+        "Swipe across the strip to turn it over",
+        "铺开后向左或向右拖动纸面"
+      ],
+      "steps": [
+        [
+          "Drag sideways",
+          "Drag horizontally from the middle of a panel",
+          "从纸页中央横向拖动，避开折痕"
+        ],
+        [
+          "Read the back",
+          "Select a panel on the reverse side",
+          "翻到背面后，点击其中一页继续阅读"
+        ],
+        [
+          "Return home",
+          "Press Home in the browser to return to the cover",
+          "在浏览器中按 Home 回到目录"
+        ]
+      ],
+      "translations": [
+        [
+          "日本語",
+          "横にドラッグして裏返します"
+        ],
+        [
+          "FR",
+          "Retourner la feuille"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    [
+      "Offline reading",
+      "Text and illustrations travel with the HTML file",
+      "文字与插图已经嵌入文件，分享 HTML 文件即可"
+    ],
+    [
+      "Move a spread",
+      "Drag the header to move a spread",
+      "按住页眉拖动阅读中的纸页"
+    ],
+    [
+      "Keyboard",
+      "Use arrows to turn, Space to unfold or fold and Home to return",
+      "方向键翻页，空格铺开或折叠，Home 返回封面"
+    ],
+    [
+      "Reduce motion",
+      "Enable reduced motion in your system for shorter transitions",
+      "需要减少动作时，可在系统中启用减少动态效果"
+    ]
+  ],
+  "sources": [
+    "Paperfold assets/fold.js · pointerdown, motion, keydown",
+    "Paperfold assets/paper-camera.js · zoom & pan",
+    "Original gesture diagrams based on this reader",
+    "Signature supplied by the owner for their guide"
+  ],
+  "lang": "en"
+}
