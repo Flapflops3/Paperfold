@@ -1,20 +1,16 @@
 <p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-# Paperfold 折页说明书
+<p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=zh"><img src=".github/try-zh.svg" width="50%" alt="在线翻阅说明书"></a><a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-zh.svg" width="50%" alt="下载技能包"></a></p>
 
-<p align="center">
-  <a href="https://flapflops3.github.io/Paperfold/?lang=zh"><img src=".github/try-zh.svg" width="47%" alt="在线翻阅说明书"></a>
-  &#160;
-  <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-zh.svg" width="47%" alt="下载技能包"></a>
-</p>
+[![Paperfold 折页说明书](.github/live-cover.svg)](https://flapflops3.github.io/Paperfold/?lang=zh)
+
+**Paperfold 折页说明书** 是一套在 Codex 中制作产品说明书的 Agent 和技能。每个栏目占一组对页，左页展示插图，右页分三步讲清操作。默认英文在前，简体中文在后
 
 [下载离线 HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[PDF 样册](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
 
-Paperfold 是一套在 Codex 中制作产品说明书的 Agent 和技能。每个栏目占一组对页，左页展示插图，右页分三步讲清操作。默认英文在前，简体中文在后
-
 折叠状态下，纸背的图文会按实际位置镜像透出。封面透印 3.1%，内页 4.3%，翻动时跟随纸面，打印和导出 PDF 时自动隐藏
 
-[![展开并翻转八格折页](docs/demo.gif)](https://flapflops3.github.io/Paperfold/?lang=zh)
+<p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=zh"><img src="docs/demo.gif" width="100%" alt="展开并翻转八格折页"></a></p>
 
 [在 YouTube 观看英文演示](https://youtu.be/z8GkIXnMs3I) · [下载演示 MP4](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [查看唱片架随附的折页](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
 

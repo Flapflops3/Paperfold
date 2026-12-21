@@ -1,10 +1,6 @@
 <p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong></p>
 
-<p align="center">
-  <a href="https://flapflops3.github.io/Paperfold/?lang=en"><img src=".github/try-en.svg" width="47%" alt="Try the live manual"></a>
-  &#160;
-  <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-en.svg" width="47%" alt="Download skill"></a>
-</p>
+<p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=en"><img src=".github/try-en.svg" width="50%" alt="Try the live manual"></a><a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-en.svg" width="50%" alt="Download skill"></a></p>
 
 [![Paperfold · A walking accordion manual](.github/live-cover.svg)](https://flapflops3.github.io/Paperfold/?lang=en)
 
@@ -14,7 +10,7 @@
 
 The folded reader shows the mirrored print on the reverse of each panel. Show-through is lighter on the cover (3.1%) than inside (4.3%). It moves with the sheet and disappears in print and PDF output
 
-[![A guide opens into a strip of eight panels](docs/demo.gif)](https://flapflops3.github.io/Paperfold/?lang=en)
+<p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=en"><img src="docs/demo.gif" width="100%" alt="A guide opens into a strip of eight panels"></a></p>
 
 [Download the film](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [See a finished manual for Self Coverflow](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
 

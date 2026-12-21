@@ -1,10 +1,6 @@
 <p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<strong>日本語</strong>　·　<a href="README.md">English</a></p>
 
-<p align="center">
-  <a href="https://flapflops3.github.io/Paperfold/?lang=ja"><img src=".github/try-ja.svg" width="47%" alt="ブラウザで試し読み"></a>
-  &#160;
-  <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-ja.svg" width="47%" alt="スキルを入手"></a>
-</p>
+<p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=ja"><img src=".github/try-ja.svg" width="50%" alt="ブラウザで試し読み"></a><a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-ja.svg" width="50%" alt="スキルを入手"></a></p>
 
 [![Paperfold · 歩く蛇腹折りの説明書](.github/live-cover.svg)](https://flapflops3.github.io/Paperfold/?lang=ja)
 
@@ -14,7 +10,7 @@
 
 折り畳んだ状態では、紙の裏側にある文字や図が左右反転してうっすらと透けて見えます。透け具合は表紙が 3.1%、本文が 4.3% です。ページをめくると裏側の印刷も紙と一緒に動きます。印刷時と PDF 書き出し時には、この裏透けの効果が消えます
 
-[![蛇腹折りの説明書を 8 面に広げて裏返す様子](docs/demo.gif)](https://flapflops3.github.io/Paperfold/?lang=ja)
+<p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=ja"><img src="docs/demo.gif" width="100%" alt="蛇腹折りの説明書を 8 面に広げて裏返す様子"></a></p>
 
 [デモ動画をダウンロード](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [Self Coverflow に付属する説明書の作例](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
 
