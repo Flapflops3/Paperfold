@@ -4,15 +4,22 @@
 
 [![Paperfold 折页说明书](.github/live-cover.svg)](https://flapflops3.github.io/Paperfold/?lang=zh)
 
-**Paperfold 折页说明书** 是一套在 Codex 中制作产品说明书的 Agent 和技能。每个栏目占一组对页，左页展示插图，右页分三步讲清操作。默认英文在前，简体中文在后
-
-[下载离线 HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[PDF 样册](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
-
-折叠状态下，纸背的图文会按实际位置镜像透出。封面透印 3.1%，内页 4.3%，翻动时跟随纸面，打印和导出 PDF 时自动隐藏
+<p align="center">用 Codex 把产品截图做成能翻阅、能铺开的图文说明书</p>
 
 <p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=zh"><img src="docs/demo.gif" width="100%" alt="展开并翻转八格折页"></a></p>
 
+<p align="center"><a href="https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html">离线 HTML</a> · <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf">PDF 样册</a></p>
+
+<details>
+<summary>说明书细节</summary>
+
+**Paperfold 折页说明书** 是一套在 Codex 中制作产品说明书的 Agent 和技能。每个栏目占一组对页，左页展示插图，右页分三步讲清操作。默认英文在前，简体中文在后
+
+折叠状态下，纸背的图文会按实际位置镜像透出。封面透印 3.1%，内页 4.3%，翻动时跟随纸面，打印和导出 PDF 时自动隐藏
+
 [在 YouTube 观看英文演示](https://youtu.be/z8GkIXnMs3I) · [下载演示 MP4](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [查看唱片架随附的折页](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
+
+</details>
 
 ## 先翻一翻
 

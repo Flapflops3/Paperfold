@@ -4,15 +4,22 @@
 
 [![Paperfold · A walking accordion manual](.github/live-cover.svg)](https://flapflops3.github.io/Paperfold/?lang=en)
 
-**Paperfold** is a Codex agent and skill for making illustrated manuals. Give it product screenshots and release notes. Each topic gets a two-page spread with a large illustration on one side and three steps on the other
-
-[Offline HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[Read the PDF](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)　·　[Watch the demo](https://youtu.be/z8GkIXnMs3I)
-
-The folded reader shows the mirrored print on the reverse of each panel. Show-through is lighter on the cover (3.1%) than inside (4.3%). It moves with the sheet and disappears in print and PDF output
+<p align="center">A Codex skill that turns product screenshots into illustrated foldout manuals</p>
 
 <p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=en"><img src="docs/demo.gif" width="100%" alt="A guide opens into a strip of eight panels"></a></p>
 
+<p align="center"><a href="https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html">Offline HTML</a> · <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf">Read the PDF</a> · <a href="https://youtu.be/z8GkIXnMs3I">Watch the demo</a></p>
+
+<details>
+<summary>Inside the manual</summary>
+
+**Paperfold** is a Codex agent and skill for making illustrated manuals. Give it product screenshots and release notes. Each topic gets a two-page spread with a large illustration on one side and three steps on the other
+
+The folded reader shows the mirrored print on the reverse of each panel. Show-through is lighter on the cover (3.1%) than inside (4.3%). It moves with the sheet and disappears in print and PDF output
+
 [Download the film](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [See a finished manual for Self Coverflow](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
+
+</details>
 
 ## Try the reader
 

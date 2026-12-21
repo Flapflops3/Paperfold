@@ -4,15 +4,22 @@
 
 [![Paperfold · 歩く蛇腹折りの説明書](.github/live-cover.svg)](https://flapflops3.github.io/Paperfold/?lang=ja)
 
-**Paperfold** は、図解入りの取扱説明書を作るための Codex エージェントとスキルです。製品のスクリーンショットやリリースノートを渡すと、テーマごとに見開きでまとめます。左のページには大きな図を、右のページには 3 ステップの操作手順を載せます
-
-[オフライン版 HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[PDF を読む](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)　·　[デモ動画を見る](https://youtu.be/z8GkIXnMs3I)
-
-折り畳んだ状態では、紙の裏側にある文字や図が左右反転してうっすらと透けて見えます。透け具合は表紙が 3.1%、本文が 4.3% です。ページをめくると裏側の印刷も紙と一緒に動きます。印刷時と PDF 書き出し時には、この裏透けの効果が消えます
+<p align="center">製品のスクリーンショットから、折りたたみ式の図解マニュアルを作る Codex スキル</p>
 
 <p align="center"><a href="https://flapflops3.github.io/Paperfold/?lang=ja"><img src="docs/demo.gif" width="100%" alt="蛇腹折りの説明書を 8 面に広げて裏返す様子"></a></p>
 
+<p align="center"><a href="https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html">オフライン HTML</a> · <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf">PDF</a> · <a href="https://youtu.be/z8GkIXnMs3I">デモ動画</a></p>
+
+<details>
+<summary>マニュアルの構成</summary>
+
+**Paperfold** は、図解入りの取扱説明書を作るための Codex エージェントとスキルです。製品のスクリーンショットやリリースノートを渡すと、テーマごとに見開きでまとめます。左のページには大きな図を、右のページには 3 ステップの操作手順を載せます
+
+折り畳んだ状態では、紙の裏側にある文字や図が左右反転してうっすらと透けて見えます。透け具合は表紙が 3.1%、本文が 4.3% です。ページをめくると裏側の印刷も紙と一緒に動きます。印刷時と PDF 書き出し時には、この裏透けの効果が消えます
+
 [デモ動画をダウンロード](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [Self Coverflow に付属する説明書の作例](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
+
+</details>
 
 ## サンプルをめくってみる
 
