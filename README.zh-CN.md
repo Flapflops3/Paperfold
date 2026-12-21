@@ -2,19 +2,19 @@
 
 # Paperfold 折页说明书
 
-[下载 Paperfold 技能包](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip) · [交互样册](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html) · [PDF 样册](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
+**[在线翻阅](https://flapflops3.github.io/Paperfold/?lang=zh)**　·　[下载 Paperfold 技能包](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip) · [下载离线 HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html) · [PDF 样册](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
 
 Paperfold 是一套在 Codex 中制作产品说明书的 Agent 和技能。每个栏目占一组对页，左页展示插图，右页分三步讲清操作。默认英文在前，简体中文在后
 
 折叠状态下，纸背的图文会按实际位置镜像透出。封面透印 3.1%，内页 4.3%，翻动时跟随纸面，打印和导出 PDF 时自动隐藏
 
-[![展开并翻转八格折页](docs/demo.gif)](https://youtu.be/z8GkIXnMs3I)
+[![展开并翻转八格折页](docs/demo.gif)](https://flapflops3.github.io/Paperfold/?lang=zh)
 
 [在 YouTube 观看英文演示](https://youtu.be/z8GkIXnMs3I) · [下载演示 MP4](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-English.mp4) · [查看唱片架随附的折页](https://github.com/Flapflops3/Self-Coverflow/blob/main/docs/images/manual.jpg)
 
 ## 先翻一翻
 
-将 HTML 样册下载到本地，用桌面浏览器打开。文字和插图已经嵌入文件，阅读时无需联网，也无需安装 Codex
+[打开在线样册](https://flapflops3.github.io/Paperfold/?lang=zh)，左右拖动翻页，双击页脚铺开。也可以下载单文件 HTML 离线阅读，无需安装 Codex
 
 | 操作 | 用法 |
 | --- | --- |
