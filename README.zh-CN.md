@@ -2,7 +2,13 @@
 
 # Paperfold 折页说明书
 
-**[在线翻阅](https://flapflops3.github.io/Paperfold/?lang=zh)**　·　[下载 Paperfold 技能包](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip) · [下载离线 HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html) · [PDF 样册](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
+<p align="center">
+  <a href="https://flapflops3.github.io/Paperfold/?lang=zh"><img src=".github/try-zh.svg" width="47%" alt="在线翻阅说明书"></a>
+  &#160;
+  <a href="https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold-Skill.zip"><img src=".github/get-zh.svg" width="47%" alt="下载技能包"></a>
+</p>
+
+[下载离线 HTML](https://github.com/Flapflops3/Paperfold/raw/refs/heads/main/docs/Paperfold.html)　·　[PDF 样册](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.pdf)
 
 Paperfold 是一套在 Codex 中制作产品说明书的 Agent 和技能。每个栏目占一组对页，左页展示插图，右页分三步讲清操作。默认英文在前，简体中文在后
 
